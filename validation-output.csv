@@ -1,0 +1,4 @@
+check_id,check_name,status,reason,tested_at
+T01,Normal Input Check,PASS,All 5 fields valid (component, environment, requests, storage_gb, unit_cost),2026-12-29 18:30:00
+T02,Missing Field Check,HOLD / REVIEW,Missing or empty data field detected,2026-12-29 18:31:00
+T03,Resource Limit Check,HOLD / REVIEW,High requests/storage exceeds safe sandbox limits,2026-12-29 18:32:00
